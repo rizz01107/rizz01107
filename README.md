@@ -1,72 +1,119 @@
-# Muhammad Rizwan | AI/ML Engineer
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rizz01107"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
-  <a href="https://github.com/rizz01107"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
-  <a href="mailto:rizwan01107@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://rizz01107.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-5B8CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"></a>
-</p>
+# Muhammad Rizwan
 
-## About
+### AI/ML Engineer · Computer Vision · Generative AI & RAG
 
-I am a BS Artificial Intelligence graduate from **The Islamia University of Bahawalpur (2022–2026)**, focused on practical AI engineering across machine learning, deep learning, natural language processing, computer vision, and generative AI.
+**Building end-to-end AI systems: multilingual NLP, computer vision, RAG pipelines and production APIs.**
 
-I enjoy building end-to-end projects—from data preparation and model evaluation to API development and application integration. My project work includes bilingual scam-message detection, mango-leaf disease classification, computer-vision fitness coaching, conversational AI, and **MARS-NLP**, a research project on multilingual scam-message classification.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizz01107)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rizz01107.github.io)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rizwan01107@gmail.com)
 
-## Skills
+![Profile views](https://komarev.com/ghpvc/?username=rizz01107&color=0e75b6&style=flat-square&label=Profile+views)
 
-- **Programming:** Python, SQL
-- **ML/DL:** scikit-learn, TensorFlow, Keras, PyTorch, model evaluation and classification
-- **NLP & GenAI:** text classification, LLM application development, prompt engineering, Gemini API, Groq API
-- **Computer Vision:** OpenCV, MediaPipe, YOLOv8/YOLOv11, MobileNetV2
-- **Backend & Tools:** FastAPI, Flask, REST APIs, WebSockets, SQLite, Docker, Git, GitHub
+</div>
+
+---
+
+## About Me
+
+- 🎓 BS Artificial Intelligence graduate, **The Islamia University of Bahawalpur (2022–2026)**
+- 🧠 Focused on **multilingual NLP (English + Roman Urdu)**, robust ML evaluation, RAG and computer vision
+- 🛠️ I build complete systems: data preparation → model training → honest evaluation → API → deployment
+- 💼 ML Engineering Intern at **FlyRank.ai** · **Samsung Innovation Campus** AI/ML alumnus · Google AI Seekho Silver Tier
+- 📍 Lahore, Pakistan
+
+---
+
+## Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**ML / Deep Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**NLP & Generative AI**
+
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Groq API](https://img.shields.io/badge/Groq%20API-F55036?style=flat-square&logo=groq&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-0e75b6?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-111827?style=flat-square)
+
+**Computer Vision**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8%20%2F%20YOLOv11-00BFFF?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![MobileNetV2](https://img.shields.io/badge/MobileNetV2-FF6F00?style=flat-square)
+
+**Backend & Tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
 
 ## Featured Projects
 
-### Research — MARS-NLP
-Research project on multilingual scam-message classification, including model comparisons, experiment documentation, error analysis, and manuscript materials. The repository contains project and release materials; **this work is not described as journal-published or peer-reviewed**.
+| Project | What it does | Stack |
+|---|---|---|
+| 🔬 **[MARS-NLP](https://github.com/rizz01107/MARS-NLP)** | Multilingual scam-message classification (English + Roman Urdu) with robustness testing on 52k perturbed variants. Character TF-IDF reached **0.976 macro-F1**, beating XLM-R. | Python · scikit-learn · XLM-R |
+| 🥭 **[MangoLeafScan AI](https://github.com/rizz01107/Mango-Leaf-Disease-Detection)** | Final-year project: mango leaf disease detection across **8 classes** with MobileNetV2. **99.07% accuracy** on a group-aware held-out test split, with a full leakage audit and a Flask web app (auth, history, admin, 75 tests). | PyTorch/Keras · Flask · SQLite |
+| 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy** on 9,120+ samples, built at Samsung Innovation Campus. | TF-IDF · Random Forest · Flask |
+| 🤖 **[Rizwan AI Companion](https://github.com/rizz01107/rizwan-ai-companion)** | Conversational AI with personality & mood analytics in English + Roman Urdu, custom memory engine and image generation. | FastAPI · Groq Cloud |
+| 📚 **[VERITAS-RAG](https://github.com/rizz01107/VERITAS-RAG)** | Evidence-aware scientific RAG with claim-level hallucination and citation verification. | Python · LLM APIs · Retrieval |
+| 🎓 **[EducationXAI](https://github.com/rizz01107/EducationXAI)** | AI learning platform: YouTube courses organized by topic with Gemini summaries, difficulty scoring and an AI roadmap generator. Deployed on Google Cloud Run. | Node.js · Express · MongoDB · Gemini |
+| 🏋️ **[RepSense-AI](https://github.com/rizz01107/RepSense-AI)** | Computer-vision fitness coach: pose estimation, repetition counting and form feedback. | MediaPipe · OpenCV |
+| 📱 **[Mobile Phone Detection](https://github.com/rizz01107/Mobile-Phone-Detection-YOLOv11)** | Real-time phone detection with a custom-trained YOLOv11 model (**87.7% mAP50**). | YOLOv11 · OpenCV |
 
-Repository: [rizz01107/MARS-NLP](https://github.com/rizz01107/MARS-NLP)
-
-### GuardAI — Bilingual Scam & Fraud Detection
-English and Roman Urdu message classification using TF-IDF and Random Forest, with a Flask application and SQLite-backed history.
-
-Repository: [rizz01107/GuardAI](https://github.com/rizz01107/GuardAI)
-
-### MangoLeafScan AI — AgriTech
-Final-year project for mango-leaf disease classification using MobileNetV2 transfer learning. The project reports 92.1% accuracy across nine disease/health categories.
-
-Repository: [Mango Leaf Disease Detection](https://github.com/rizz01107/Mango-Leaf-Disease-Detection)
-
-### Rizwan AI Companion
-FastAPI-based conversational assistant project with chat-history and mood/emotion-related features.
-
-Repository: [rizz01107/rizwan-ai-companion](https://github.com/rizz01107/rizwan-ai-companion)
-
-### RepSense-AI — Smart Fitness Coach
-Computer-vision fitness project using pose estimation, repetition counting, and feedback workflows.
-
-Repository: [rizz01107/RepSense-AI](https://github.com/rizz01107/RepSense-AI)
-
-### EducationXAI
-AI-assisted educational project for learning content discovery and roadmap features.
-
-Repository: [rizz01107/EducationXAI](https://github.com/rizz01107/EducationXAI)
+---
 
 ## Experience & Learning
 
-- **FlyRank AI:** Completed machine-learning internship assignments and capstone work in 2026.
-- **Samsung Innovation Campus:** AI/ML training and applied project work in 2026, including the GuardAI capstone.
-- **Google Developer Program — AI Seekho:** Silver Tier.
-- Additional learning: Google AI Essentials, Google Cloud Skills Boost — Introduction to Generative AI, Google Crash Course on Python, and Kaggle Learn — Python.
+- **FlyRank.ai** — ML Engineering Intern (2026): search-intelligence ML pipeline, capstone work
+- **Samsung Innovation Campus** — AI & ML Program (2026): GuardAI capstone
+- **Google Developer Program, AI Seekho** — Silver Tier; EducationXAI built for AI Seekho 2026
+- **DevVerse** — AI Intern (2024)
+- Certifications: Machine Learning Specialization (Stanford Online) · Probability for AI (Stanford) · Google AI Essentials · Google Cloud Skills Boost
 
 ## Education
 
-**BS Artificial Intelligence** — The Islamia University of Bahawalpur, 2022–2026.
+**BS Artificial Intelligence** — The Islamia University of Bahawalpur, 2022–2026
 
-## Contact
+---
 
-- Email: [rizwan01107@gmail.com](mailto:rizwan01107@gmail.com)
-- LinkedIn: [linkedin.com/in/rizz01107](https://www.linkedin.com/in/rizz01107)
-- Portfolio: [rizz01107.github.io](https://rizz01107.github.io)
-- GitHub: [github.com/rizz01107](https://github.com/rizz01107)
+## GitHub Stats
+
+<div align="center">
+
+![Muhammad Rizwan's GitHub stats](https://github-readme-stats.vercel.app/api?username=rizz01107&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rizz01107&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+**Open to AI/ML Engineer roles and research opportunities.**
+
+📧 rizwan01107@gmail.com · 🌐 [rizz01107.github.io](https://rizz01107.github.io) · 💼 [linkedin.com/in/rizz01107](https://www.linkedin.com/in/rizz01107)
+
+</div>
