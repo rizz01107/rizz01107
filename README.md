@@ -75,7 +75,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | 🔬 **[MARS-NLP](https://github.com/rizz01107/MARS-NLP)** | Multilingual scam-message classification (English + Roman Urdu) with robustness testing on 52k perturbed variants. Character TF-IDF reached **0.976 macro-F1**, beating XLM-R. | Python · scikit-learn · XLM-R |
-| 🥭 **[MangoLeafScan AI](https://github.com/rizz01107/Mango-Leaf-Disease-Detection)** | Final-year project: mango leaf disease detection across **8 classes** with MobileNetV2. **99.07% accuracy** on a group-aware held-out test split, with a full leakage audit and a Flask web app (auth, history, admin, 75 tests). | PyTorch/Keras · Flask · SQLite |
+| 🥭 **[MangoLeafScan AI](https://github.com/rizz01107/Mango-Leaf-Disease-Detection)** | Final-year project: mango leaf disease detection across **8 classes** with MobileNetV2. **99.07% accuracy** on a group-aware held-out test split, with a full leakage audit and a Flask web app (auth, history, admin, 75 tests). | TensorFlow/Keras · Flask · SQLite |
 | 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy** on 9,120+ samples, built at Samsung Innovation Campus. | TF-IDF · Random Forest · Flask |
 | 🤖 **[Rizwan AI Companion](https://github.com/rizz01107/rizwan-ai-companion)** | Conversational AI with personality & mood analytics in English + Roman Urdu, custom memory engine and image generation. | FastAPI · Groq Cloud |
 | 📚 **[VERITAS-RAG](https://github.com/rizz01107/VERITAS-RAG)** | Evidence-aware scientific RAG with claim-level hallucination and citation verification. | Python · LLM APIs · Retrieval |
@@ -87,11 +87,22 @@
 
 ## Experience & Learning
 
-- **FlyRank.ai** — ML Engineering Intern (2026): search-intelligence ML pipeline, capstone work
-- **Samsung Innovation Campus** — AI & ML Program (2026): GuardAI capstone
+- **FlyRank.ai** — Machine Learning Engineer (Intern), Jun – Sep 2026: 25 assignments in data wrangling, embeddings & clustering, intent modeling; "Google Search Ranking & Discoverability" capstone accepted
+- **Samsung Innovation Campus** — AI Intern / Trainee, Lahore, Jan – Mar 2026: ML, deep learning, CV and NLP program; GuardAI capstone
+- **DevVerse IT Solutions** — Artificial Intelligence Intern, Islamabad, Jul – Sep 2024: ML models, NLP and data analysis
 - **Google Developer Program, AI Seekho** — Silver Tier; EducationXAI built for AI Seekho 2026
-- **DevVerse** — AI Intern (2024)
-- Certifications: Machine Learning Specialization (Stanford Online) · Probability for AI (Stanford) · Google AI Essentials · Google Cloud Skills Boost
+
+**Certifications**
+
+- 🏅 **Machine Learning Specialization** — Stanford Online
+- 🏅 **Probability for AI** — Stanford University
+- ⭐ **Software Engineer — 99th Percentile** — TestGorilla
+- ⭐ **Algorithms for Software Engineering — 99th Percentile** — TestGorilla
+- Google AI Essentials · Prompt Design in Vertex AI (Skill Badge) · Build a Website on Google Cloud (Skill Badge) — Google
+- Introduction to Generative AI — Google Cloud Skills Boost
+- Critical Thinking in the AI Era — HP LIFE
+- 2026 Aspire Leaders Program — Aspire Institute
+- AWS Student Community Day — AWS Community Pakistan
 
 ## Education
 
