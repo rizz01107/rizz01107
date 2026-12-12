@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://rizz01107.github.io/profile.jpg" width="190" alt="Muhammad Rizwan" />
+
 # Muhammad Rizwan
 
 ### AI/ML Engineer · Computer Vision · Generative AI & RAG
