@@ -83,7 +83,7 @@
 | 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy, 94.2% precision, 90.8% recall** on 9,120+ samples, Flask dashboard under 150 ms, built at Samsung Innovation Campus through Knowledge Streams. | TF-IDF · Random Forest · Flask |
 | 🤖 **[Rizwan AI Companion](https://github.com/rizz01107/rizwan-ai-companion)** | Conversational AI with personality & mood analytics in English + Roman Urdu, custom memory engine and image generation. | FastAPI · Groq Cloud |
 | 📚 **[VERITAS-RAG](https://github.com/rizz01107/VERITAS-RAG)** | Evidence-aware scientific RAG with claim-level hallucination and citation verification. | Python · LLM APIs · Retrieval |
-| 🎓 **[EducationXAI](https://github.com/rizz01107/EducationXAI)** | AI learning platform: YouTube courses organized by topic with Gemini summaries, difficulty scoring and an AI roadmap generator. Deployed on Google Cloud Run. | Node.js · Express · MongoDB · Gemini |
+| 🎓 **[EducationXAI](https://github.com/rizz01107/EducationXAI)** | AI learning platform: YouTube courses organized by topic with Gemini summaries, difficulty scoring and an AI roadmap generator. Previously deployed on Google Cloud Run. | Node.js · Express · MongoDB · Gemini |
 | 🏋️ **[RepSense-AI](https://github.com/rizz01107/RepSense-AI)** | Computer-vision fitness coach: pose estimation, repetition counting and form feedback. | MediaPipe · OpenCV |
 | 📱 **[Mobile Phone Detection](https://github.com/rizz01107/Mobile-Phone-Detection-YOLOv11)** | Real-time phone detection with a custom-trained YOLOv11 model (**87.7% mAP50**). | YOLOv11 · OpenCV |
 
