@@ -4,9 +4,9 @@
 
 # Muhammad Rizwan
 
-### AI/ML Engineer · Computer Vision · Generative AI & RAG
+### AI/ML Engineer & AI Researcher · Computer Vision · NLP · RAG & LLM Applications
 
-**Building end-to-end AI systems: multilingual NLP, computer vision, RAG pipelines and production APIs.**
+**NSRI Hackathon 2026 Winner (ML Lead, Team MIRACLE) · Building end-to-end AI systems: multilingual NLP, computer vision, RAG pipelines and production APIs.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizz01107)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rizz01107.github.io)
@@ -23,7 +23,8 @@
 - 🎓 BS Artificial Intelligence graduate, **The Islamia University of Bahawalpur (2022–2026)**
 - 🧠 Focused on **multilingual NLP (English + Roman Urdu)**, robust ML evaluation, RAG and computer vision
 - 🛠️ I build complete systems: data preparation → model training → honest evaluation → API → deployment
-- 💼 ML Engineering Intern at **FlyRank.ai** · **Samsung Innovation Campus** AI/ML alumnus · Google AI Seekho Silver Tier
+- 🏆 **Winner, NSRI Research Hackathon 2026 — Neurotechnology Challenge** (ML Lead, Team MIRACLE): EEG channel selection, 4-channel montage, 0.74 macro-F1, LOSO validation — [repo](https://github.com/aquiv25/minimum-viable-montage-) · [winner page](https://nsri-hackathon.org/winner?team=miracle)
+- 💼 ML Engineering Intern at **FlyRank.ai** · **Samsung Innovation Campus through Knowledge Streams** · Google AI Seekho Silver Tier
 - 📍 Lahore, Pakistan
 
 ---
@@ -76,9 +77,10 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🧠 **[Minimum Viable Montage — NSRI Winner](https://github.com/aquiv25/minimum-viable-montage-)** | EEG channel selection for cognitive-overload detection. ML Lead, Team MIRACLE; cross-subject LOSO validation, **4-channel montage, 0.74 macro-F1**. | Python · EEG · ML evaluation |
 | 🔬 **[MARS-NLP](https://github.com/rizz01107/MARS-NLP)** | Multilingual scam-message classification (English + Roman Urdu) with robustness testing on 52k perturbed variants. Character TF-IDF reached **0.976 macro-F1**, beating XLM-R. | Python · scikit-learn · XLM-R |
 | 🥭 **[MangoLeafScan AI](https://github.com/rizz01107/Mango-Leaf-Disease-Detection)** | Final-year project: mango leaf disease detection across **8 classes** with MobileNetV2. **99.07% accuracy** on a group-aware held-out test split, with a full leakage audit and a Flask web app (auth, history, admin, 75 tests). | TensorFlow/Keras · Flask · SQLite |
-| 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy** on 9,120+ samples, built at Samsung Innovation Campus. | TF-IDF · Random Forest · Flask |
+| 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy** on 9,120+ samples, built at Samsung Innovation Campus through Knowledge Streams. | TF-IDF · Random Forest · Flask |
 | 🤖 **[Rizwan AI Companion](https://github.com/rizz01107/rizwan-ai-companion)** | Conversational AI with personality & mood analytics in English + Roman Urdu, custom memory engine and image generation. | FastAPI · Groq Cloud |
 | 📚 **[VERITAS-RAG](https://github.com/rizz01107/VERITAS-RAG)** | Evidence-aware scientific RAG with claim-level hallucination and citation verification. | Python · LLM APIs · Retrieval |
 | 🎓 **[EducationXAI](https://github.com/rizz01107/EducationXAI)** | AI learning platform: YouTube courses organized by topic with Gemini summaries, difficulty scoring and an AI roadmap generator. Deployed on Google Cloud Run. | Node.js · Express · MongoDB · Gemini |
@@ -100,9 +102,6 @@
 - 🏅 **Probability for AI** — Stanford University
 - ⭐ **Software Engineer — 99th Percentile** — TestGorilla
 - ⭐ **Algorithms for Software Engineering — 99th Percentile** — TestGorilla
-- Google AI Essentials · Prompt Design in Vertex AI (Skill Badge) · Build a Website on Google Cloud (Skill Badge) — Google
-- Introduction to Generative AI — Google Cloud Skills Boost
-- Critical Thinking in the AI Era — HP LIFE
 - 2026 Aspire Leaders Program — Aspire Institute
 - AWS Student Community Day — AWS Community Pakistan
 
@@ -125,7 +124,7 @@
 
 <div align="center">
 
-**Open to AI/ML Engineer roles and research opportunities.**
+**Open to AI/ML Engineer and AI Researcher roles, research opportunities, contract and freelance AI projects — Pakistan and international, remote / on-site / hybrid.**
 
 📧 rizwan01107@gmail.com · 🌐 [rizz01107.github.io](https://rizz01107.github.io) · 💼 [linkedin.com/in/rizz01107](https://www.linkedin.com/in/rizz01107)
 
