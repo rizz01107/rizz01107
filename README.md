@@ -80,7 +80,7 @@
 | 🧠 **[Minimum Viable Montage — NSRI Winner](https://github.com/aquiv25/minimum-viable-montage-)** | EEG channel selection for cognitive-overload detection. ML Lead, Team MIRACLE; cross-subject LOSO validation, **4-channel montage, 0.74 macro-F1**. | Python · EEG · ML evaluation |
 | 🔬 **[MARS-NLP](https://github.com/rizz01107/MARS-NLP)** | Multilingual scam-message classification (English + Roman Urdu) with robustness testing on 52k perturbed variants. Character TF-IDF reached **0.976 macro-F1**, beating XLM-R. | Python · scikit-learn · XLM-R |
 | 🥭 **[MangoLeafScan AI](https://github.com/rizz01107/Mango-Leaf-Disease-Detection)** | Final-year project: mango leaf disease detection across **8 classes** with MobileNetV2. **99.07% accuracy** on a group-aware held-out test split, with a full leakage audit and a Flask web app (auth, history, admin, 75 tests). | TensorFlow/Keras · Flask · SQLite |
-| 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy** on 9,120+ samples, built at Samsung Innovation Campus through Knowledge Streams. | TF-IDF · Random Forest · Flask |
+| 🛡️ **[GuardAI](https://github.com/rizz01107/GuardAI)** | Bilingual English + Roman Urdu scam & fraud detection, **92.1% accuracy, 94.2% precision, 90.8% recall** on 9,120+ samples, Flask dashboard under 150 ms, built at Samsung Innovation Campus through Knowledge Streams. | TF-IDF · Random Forest · Flask |
 | 🤖 **[Rizwan AI Companion](https://github.com/rizz01107/rizwan-ai-companion)** | Conversational AI with personality & mood analytics in English + Roman Urdu, custom memory engine and image generation. | FastAPI · Groq Cloud |
 | 📚 **[VERITAS-RAG](https://github.com/rizz01107/VERITAS-RAG)** | Evidence-aware scientific RAG with claim-level hallucination and citation verification. | Python · LLM APIs · Retrieval |
 | 🎓 **[EducationXAI](https://github.com/rizz01107/EducationXAI)** | AI learning platform: YouTube courses organized by topic with Gemini summaries, difficulty scoring and an AI roadmap generator. Deployed on Google Cloud Run. | Node.js · Express · MongoDB · Gemini |
@@ -91,7 +91,7 @@
 
 ## Experience & Learning
 
-- **FlyRank.ai** — Machine Learning Engineer (Intern), Jun – Sep 2026: 25 assignments in data wrangling, embeddings & clustering, intent modeling; "Google Search Ranking & Discoverability" capstone accepted
+- **FlyRank.ai** — Machine Learning Engineer (Intern), Jun – Sep 2026: 30,000-page search dataset, client-grouped Random Forest, **Precision@50 +35% (0.46 → 0.62)**, Precision@20 0.65, leakage audit (inflated AUC 1.000 vs true 0.782), 25 deliverables, capstone manuscript accepted
 - **Samsung Innovation Campus** — AI Intern / Trainee, Lahore, Jan – Mar 2026: ML, deep learning, CV and NLP program; GuardAI capstone
 - **DevVerse IT Solutions** — Artificial Intelligence Intern, Islamabad, Jul – Sep 2024: ML models, NLP and data analysis
 - **Google Developer Program, AI Seekho** — Silver Tier; EducationXAI built for AI Seekho 2026
@@ -102,14 +102,19 @@
 - 🏅 **Probability for AI** — Stanford University
 - ⭐ **Software Engineer — 99th Percentile** — TestGorilla
 - ⭐ **Algorithms for Software Engineering — 99th Percentile** — TestGorilla
-- 2026 Aspire Leaders Program — Aspire Institute
-- AWS Student Community Day — AWS Community Pakistan
+- 🏆 **NSRI Research Hackathon 2026 Winner** — ML Lead, Team MIRACLE
+- Silicon Valley Certified Co-Founder — Aspire Pakistan (100%)
 
 ## Education
 
 **BS Artificial Intelligence** — The Islamia University of Bahawalpur, 2022–2026
 
 ---
+
+## Open Source
+
+- **31 merged pull requests** across my own repos (tests, CI, security and documentation fixes) plus external open-source contributions
+- GitHub achievements: **Pull Shark x2 · YOLO**
 
 ## GitHub Stats
 
