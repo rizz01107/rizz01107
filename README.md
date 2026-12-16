@@ -113,7 +113,7 @@
 
 ## Open Source
 
-- **32 merged pull requests** (31 across my own repos: tests, CI, security and documentation fixes, plus 1 merged external PR to freqtrade-skills) and 3 more external PRs open in review (EdgeRunner, shardeval, agent-tool-call-gate)
+- **33 merged pull requests** (31 across my own repos: tests, CI, security and documentation fixes, plus 2 merged external PRs to freqtrade-skills and agent-tool-call-gate) and 2 more external PRs open in review (EdgeRunner, shardeval)
 - GitHub achievements: **Pull Shark x2 · YOLO**
 
 ## GitHub Stats
