@@ -13,8 +13,9 @@ def api(path):
     except urllib.error.HTTPError:
         # Actions GITHUB_TOKEN is scoped to this repo only; public data
         # is readable unauthenticated.
-        req.headers.pop("Authorization", None)
-        with urllib.request.urlopen(req) as r:
+        req2 = urllib.request.Request(req.full_url, headers={
+            "Accept": "application/vnd.github+json", "User-Agent": USER})
+        with urllib.request.urlopen(req2) as r:
             return json.load(r)
 
 repos = api(f"users/{USER}/repos?per_page=100")
