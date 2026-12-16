@@ -1,4 +1,4 @@
-import json, os, urllib.request
+import json, os, urllib.error, urllib.request
 
 USER = "rizz01107"
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -7,8 +7,15 @@ def api(path):
     req = urllib.request.Request(f"https://api.github.com/{path}",
         headers={"Accept": "application/vnd.github+json", "User-Agent": USER,
                  **({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {})})
-    with urllib.request.urlopen(req) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req) as r:
+            return json.load(r)
+    except urllib.error.HTTPError:
+        # Actions GITHUB_TOKEN is scoped to this repo only; public data
+        # is readable unauthenticated.
+        req.headers.pop("Authorization", None)
+        with urllib.request.urlopen(req) as r:
+            return json.load(r)
 
 repos = api(f"users/{USER}/repos?per_page=100")
 stars = 0
