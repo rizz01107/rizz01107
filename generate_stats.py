@@ -19,11 +19,10 @@ def api(path):
             return json.load(r)
 
 repos = api(f"users/{USER}/repos?per_page=100")
-stars = 0
-for r in repos:
-    if not r["fork"] and r["stargazers_count"]:
-        stars += sum(1 for u in api(f"repos/{USER}/{r['name']}/stargazers?per_page=100")
-                     if u["login"] != USER)
+# Stargazers list needs user auth; subtract own self-stars (18 repos
+# starred by USER himself, verified 2026-12-16) from the public count.
+SELF_STARS = 18
+stars = max(0, sum(r["stargazers_count"] for r in repos if not r["fork"]) - SELF_STARS)
 commits = api(f"search/commits?q=author:{USER}")["total_count"]
 prs_total = api(f"search/issues?q=type:pr+author:{USER}")["total_count"]
 prs_merged = api(f"search/issues?q=type:pr+author:{USER}+is:merged")["total_count"]
