@@ -120,8 +120,8 @@
 
 <div align="center">
 
-![Muhammad Rizwan's GitHub stats](https://github-readme-stats.vercel.app/api?username=rizz01107&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rizz01107&layout=compact&theme=tokyonight&hide_border=true)
+![Muhammad Rizwan's GitHub stats](./stats.svg)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rizz01107&layout=compact&theme=tokyonight&hide_border=true&count_private=true&langs_count=6)
 
 </div>
 
