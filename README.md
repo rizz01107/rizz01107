@@ -113,7 +113,7 @@
 
 ## Open Source
 
-- **33 merged pull requests** (31 across my own repos: tests, CI, security and documentation fixes, plus 2 merged external PRs to freqtrade-skills and agent-tool-call-gate) and 1 more external PR open in review (shardeval); also reported an image-augmentation bug in EdgeRunner, with the fix landed upstream
+- **33 merged pull requests** (31 across my own repos: tests, CI, security and documentation fixes, plus 2 merged external PRs to freqtrade-skills and agent-tool-call-gate) and 1 more external PR open in review (ResearchScope); also reported an image-augmentation bug in EdgeRunner, with the maintainer's fix merged upstream (my duplicate PR was closed)
 - GitHub achievements: **Pull Shark x2 · YOLO**
 
 ## GitHub Stats
